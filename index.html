@@ -6,31 +6,69 @@
     <title>Labb 2 grupp 42</title>
   </head>
 
-  <body>
-    <h1 style="text-align: center">Labb 2. Grupp 42</h1>
-    
-    <div style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr; grid-template-rows:20px 20px 20px 20px 20px 20px 20px; gap: 10px; align-items: center; background-color: lightslategrey; padding: 30px; border-radius: 18px;" >
+  <body style="background-color: gray">
+    <h1
+      style="
+        text-align: center;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+      "
+    >
+      Labb 2. Grupp 42
+    </h1>
 
-        <p style="grid-column: 1; ;">color</p>
-        <input type="text" name="color" id="color" class="textfield" style="grid-column-start: 3; grid-column-end: 8;" >
+    <div
+      style="
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 20px 20px 20px 20px 20px 20px 20px;
+        gap: 10px;
+        align-items: center;
+        background-color: lightslategrey;
+        padding: 30px;
+        border-radius: 18px;
+      "
+    >
+      <p style="grid-column: 1">color</p>
+      <input
+        type="text"
+        name="color"
+        id="color"
+        class="textfield"
+        style="grid-column-start: 3; grid-column-end: 8"
+      />
 
-        <p style="grid-column: 1;;">content</p>
-        <input type="text" name="content" id="content" class="textfield" style="grid-column-start: 3; grid-column-end: 8;">
+      <p style="grid-column: 1">content</p>
+      <input
+        type="text"
+        name="content"
+        id="content"
+        class="textfield"
+        style="grid-column-start: 3; grid-column-end: 8"
+      />
 
-        <p style="grid-column: 1;">checkbox</p>
-        <input type="checkbox" name="divStyle" id="divStyle" class="checkbox" style="grid-column: 3;">
-    
-        <button style="grid-column: 1;">Ta bort</button>
-        <div style="background: lightgray; grid-row-start: 5;grid-row-end: 7; grid-column-start: 1; grid-column-end: 8; padding: 10px;">
-            div som inte gör något
-        </div>
+      <p style="grid-column: 1">checkbox</p>
+      <input
+        type="checkbox"
+        name="divStyle"
+        id="divStyle"
+        class="checkbox"
+        style="grid-column: 3"
+      />
 
+      <button style="grid-column: 1">Ta bort</button>
+      <div
+        style="
+          background: lightgray;
+          grid-row-start: 5;
+          grid-row-end: 7;
+          grid-column-start: 1;
+          grid-column-end: 8;
+          padding: 10px;
+        "
+      >
+        div som inte gör något
+      </div>
     </div>
-
- 
-
-    </body>
-
-
+    <script src="script.js"></script>
   </body>
 </html>
