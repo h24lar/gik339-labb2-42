@@ -10,4 +10,6 @@ console.log(button);
 const div = document.querySelector("#DivId");
 console.log(div);
 
-function eventlyssnare(target) {}
+function eventlyssnare(e) {
+  console.log(e.target);
+}
