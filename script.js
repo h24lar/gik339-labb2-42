@@ -22,12 +22,18 @@ function handleInput(e) {
     div.innerHTML = e.target.value;
   }
 }
-textcontent.addEventListener("input", handleInput);
-textcolor.addEventListener("input", handleInput);
 
 checkbox.addEventListener("change", (e) => {
   div.style.backgroundColor = textcolor.value;
 });
+
+button.addEventListener("click", (e) => {
+  div.innerHTML = "";
+  div.style.backgroundColor = "lightgrey";
+});
+
+textcontent.addEventListener("input", handleInput);
+textcolor.addEventListener("input", handleInput);
 
 //function handleClick(e) {
 //  console.log("någonting har hänt :O", e);
