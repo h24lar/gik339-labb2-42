@@ -29,22 +29,9 @@ checkbox.addEventListener("change", (e) => {
 
 button.addEventListener("click", (e) => {
   div.innerHTML = "";
-  div.style.backgroundColor = "lightgrey";
+  div.style.backgroundColor = "inherit";
   //div.remove();
 });
 
 textcontent.addEventListener("input", handleInput);
 textcolor.addEventListener("input", handleInput);
-
-//function handleClick(e) {
-//  console.log("någonting har hänt :O", e);
-//}
-//textcolor.addEventListener("click", handleClick);
-
-//function handleMouseOver() {
-//  console.log("checkbox har musats över :O");
-//}
-//
-//button.addEventListener("click", handleClick);
-//
-//checkbox.addEventListener("mouseover", handleMouseOver);
