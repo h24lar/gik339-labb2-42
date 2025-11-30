@@ -30,6 +30,7 @@ checkbox.addEventListener("change", (e) => {
 button.addEventListener("click", (e) => {
   div.innerHTML = "";
   div.style.backgroundColor = "lightgrey";
+  //div.remove();
 });
 
 textcontent.addEventListener("input", handleInput);
